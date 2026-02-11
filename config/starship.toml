@@ -1,0 +1,31 @@
+format = """
+[](#573ca1)\
+$directory\
+[](fg:#573ca1 bg:#4c5f1b )\
+$git_branch\
+$git_status\
+[](fg:#4C5F1B bg:#3E94D3)\
+$c$rust$golang$nodejs\
+[](fg:#3E94D3 bg:#24210E)\
+$time\
+[ ](fg:#24210E)\
+$character"""
+
+[directory]
+style = "bg:#573ca1 fg:#ffffff"
+format = "[ $path ]($style)"
+
+[git_branch]
+symbol = " "
+style = "bg:#4C5F1B fg:#ffffff"
+format = "[[ $symbol $branch ]($style)]($style)"
+
+[time]
+disabled = false
+time_format = "%R" # Heure actuelle
+style = "bg:#24210E fg:#ffffff"
+format = "[[  $time ]($style)]($style)"
+
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[➜](bold red)"
